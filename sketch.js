@@ -55,6 +55,8 @@ function setup() {
 
   editorArea = createElement('textarea').parent(app);
   editorArea.elt.addEventListener('keydown', onKey);
+  // iOSでは入力欄をタップした時点で音声を有効化しておく
+  editorArea.elt.addEventListener('pointerdown', () => ctx.resume());
 
   createButton('保存').parent(app).mousePressed(saveText);
 }

@@ -1,19 +1,18 @@
 html, body {
   margin: 0;
   padding: 0;
-  height: 100%;
 }
 body {
-  display: flex;
-  justify-content: center;
-  align-items: center;
   font-family: system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%;
 }
 #app {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  width: 420px;
+  gap: 12px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 16px;
 }
 #app .status {
   margin: 0;
@@ -23,28 +22,33 @@ body {
 #app .row {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
 }
 #app .row .label {
-  width: 120px;
-  font-size: 13px;
+  flex: 0 0 9em;
+  font-size: 15px;
 }
 #app .row input[type=range] {
   flex: 1;
+  min-width: 0;
+  height: 28px;
 }
 #app .row select {
   flex: 1;
-  padding: 2px;
+  min-width: 0;
+  font-size: 16px;
+  padding: 4px;
 }
 #app textarea {
   width: 100%;
-  height: 240px;
+  height: 40vh;
   box-sizing: border-box;
   font-family: monospace;
-  font-size: 15px;
+  font-size: 16px; /* 16px未満だとiOSで入力時に勝手にズームされる */
   padding: 10px;
 }
 #app button {
   align-self: flex-start;
-  padding: 6px 18px;
+  font-size: 16px;
+  padding: 8px 24px;
 }
