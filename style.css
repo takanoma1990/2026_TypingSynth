@@ -1,0 +1,50 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: system-ui, sans-serif;
+}
+#app {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 420px;
+}
+#app .status {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+#app .row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+#app .row .label {
+  width: 120px;
+  font-size: 13px;
+}
+#app .row input[type=range] {
+  flex: 1;
+}
+#app .row select {
+  flex: 1;
+  padding: 2px;
+}
+#app textarea {
+  width: 100%;
+  height: 240px;
+  box-sizing: border-box;
+  font-family: monospace;
+  font-size: 15px;
+  padding: 10px;
+}
+#app button {
+  align-self: flex-start;
+  padding: 6px 18px;
+}
