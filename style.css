@@ -70,6 +70,10 @@ body {
   background: #fff;
 }
 
+#app .row.disabled {
+  opacity: 0.35;
+}
+
 /* セレクト */
 #app .row select {
   flex: 1;
@@ -104,6 +108,15 @@ body {
 }
 
 /* ボタン */
+#app .buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+#app button.active {
+  border-color: #f55;
+  color: #f55;
+}
 #app button {
   align-self: flex-start;
   font-size: 16px;
