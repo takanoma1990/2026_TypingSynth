@@ -1,6 +1,8 @@
 html, body {
   margin: 0;
   padding: 0;
+  background: #000;
+  color: #eee;
 }
 body {
   font-family: system-ui, sans-serif;
@@ -11,13 +13,15 @@ body {
   flex-direction: column;
   gap: 12px;
   width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
   box-sizing: border-box;
   padding: 16px;
 }
 #app .status {
   margin: 0;
-  font-size: 14px;
-  color: #555;
+  font-size: 13px;
+  color: #888;
 }
 #app .row {
   display: flex;
@@ -26,29 +30,91 @@ body {
 }
 #app .row .label {
   flex: 0 0 9em;
-  font-size: 15px;
+  font-size: 14px;
+  color: #ccc;
+  font-variant-numeric: tabular-nums;
 }
+
+/* スライダー */
 #app .row input[type=range] {
   flex: 1;
   min-width: 0;
   height: 28px;
+  background: transparent;
+  -webkit-appearance: none;
+  appearance: none;
 }
+#app .row input[type=range]::-webkit-slider-runnable-track {
+  height: 4px;
+  background: #333;
+  border-radius: 2px;
+}
+#app .row input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  margin-top: -6px;
+  border-radius: 50%;
+  background: #fff;
+}
+#app .row input[type=range]::-moz-range-track {
+  height: 4px;
+  background: #333;
+  border-radius: 2px;
+}
+#app .row input[type=range]::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border: none;
+  border-radius: 50%;
+  background: #fff;
+}
+
+/* セレクト */
 #app .row select {
   flex: 1;
   min-width: 0;
   font-size: 16px;
-  padding: 4px;
+  padding: 6px;
+  background: #111;
+  color: #eee;
+  border: 1px solid #444;
+  border-radius: 4px;
 }
+
+/* テキストエディタ */
 #app textarea {
   width: 100%;
   height: 40vh;
   box-sizing: border-box;
   font-family: monospace;
   font-size: 16px; /* 16px未満だとiOSで入力時に勝手にズームされる */
-  padding: 10px;
+  line-height: 1.6;
+  padding: 12px;
+  background: #000;
+  color: #fff;
+  caret-color: #fff;
+  border: 1px solid #444;
+  border-radius: 4px;
+  outline: none;
+  resize: vertical;
 }
+#app textarea:focus {
+  border-color: #aaa;
+}
+
+/* ボタン */
 #app button {
   align-self: flex-start;
   font-size: 16px;
   padding: 8px 24px;
+  background: #000;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+#app button:active {
+  background: #fff;
+  color: #000;
 }
